@@ -13,10 +13,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Unzip project if needed
-        run: |
-          if [ -f "gmp_kilavuzu_android_github.zip" ]; then
-            unzip -o gmp_kilavuzu_android_github.zip
-          fi
+        run: |            unzip -o "gmp_kilavuzu_android_github (1).zip"
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
