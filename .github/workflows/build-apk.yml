@@ -15,7 +15,6 @@ jobs:
       - name: Unzip project if needed
         run:  unzip -o gmp_kilavuzu_v3_android_github.zip
 
-
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
